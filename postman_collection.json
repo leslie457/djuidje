@@ -1,0 +1,118 @@
+{
+  "info": {
+    "name": "API Blog Backend",
+    "description": "Collection Postman pour l'API Blog avec MySQL",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:2500/api/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "2500",
+          "path": ["api", "health"]
+        }
+      }
+    },
+    {
+      "name": "Get All Blogs",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:2500/api/blogs",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "2500",
+          "path": ["api", "blogs"]
+        }
+      }
+    },
+    {
+      "name": "Create Blog",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titre\": \"Mon premier blog\",\n  \"contenu\": \"Contenu de mon blog\",\n  \"auteur\": \"Brenda\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:2500/api/blogs",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "2500",
+          "path": ["api", "blogs"]
+        }
+      }
+    },
+    {
+      "name": "Get Blog by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:2500/api/blogs/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "2500",
+          "path": ["api", "blogs", "1"]
+        }
+      }
+    },
+    {
+      "name": "Update Blog",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titre\": \"Titre modifié\",\n  \"contenu\": \"Contenu modifié\",\n  \"auteur\": \"Brenda\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:2500/api/blogs/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "2500",
+          "path": ["api", "blogs", "1"]
+        }
+      }
+    },
+    {
+      "name": "Delete Blog",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:2500/api/blogs/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "2500",
+          "path": ["api", "blogs", "1"]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:2500",
+      "type": "string"
+    }
+  ]
+}
